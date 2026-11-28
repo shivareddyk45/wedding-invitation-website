@@ -199,16 +199,14 @@
       sublineEn: 'Little moments from the years that brought us here.',
       sublineTe: 'మా ప్రయాణంలోని అందమైన మధుర జ్ఞాపకాలు.',
       photos: [
-        { src: 'assets/images/gallery-01.webp', alt: 'Wedding floral mandap celebration', captionEn: 'Sacred Floral Mandap', captionTe: 'కళ్యాణ మండపం', feature: true },
-        { src: 'assets/images/gallery-02.webp', alt: 'Traditional saree celebration walk', captionEn: 'Ceremonial Walk', captionTe: 'సంప్రదాయ నడక' },
-        { src: 'assets/images/gallery-03.webp', alt: 'Celebration smiles and laughter', captionEn: 'Smiles & Festivity', captionTe: 'చిరునవ్వులు, వేడుకలు' },
-        { src: 'assets/images/gallery-04.webp', alt: 'Evening reception gala moments', captionEn: 'Evening Gala', captionTe: 'సంధ్యా వేడుక' },
-        { src: 'assets/images/gallery-05.webp', alt: 'Candid warm portraits', captionEn: 'Candid Radiance', captionTe: 'మధుర క్షణాలు' },
-        { src: 'assets/images/gallery-06.webp', alt: 'Traditional musical sangeet celebration', captionEn: 'Celebration Beats', captionTe: 'సంగీత వేడుక' },
-        { src: 'assets/images/gallery-07.webp', alt: 'Sacred garland exchange ritual', captionEn: 'Garland Exchange', captionTe: 'వరమాల మహోత్సవం' },
-        { src: 'assets/images/gallery-08.webp', alt: 'Traditional festive blessings', captionEn: 'Cherished Blessings', captionTe: 'ఆశీర్వాదాలు' },
-        { src: 'assets/images/gallery-09.webp', alt: 'Joyful candid together moment', captionEn: 'Together in Joy', captionTe: 'ఆనంద క్షణాలు' },
-        { src: 'assets/images/gallery-10.webp', alt: 'Serene sunset celebration', captionEn: 'Serene Reflections', captionTe: 'ప్రశాంత సంధ్య', feature: true }
+        { src: 'assets/images/gallery-01.webp', alt: 'Bridegroom and Bride', captionEn: 'Bridegroom & Bride', captionTe: 'వధూవరులు' },
+        { src: 'assets/images/gallery-02.webp', alt: 'A Promise of Forever – Ring Exchange', captionEn: 'A Promise of Forever – Ring Exchange', captionTe: 'నిశ్చితార్థం – ఉంగరాల మార్పిడి' },
+        { src: 'assets/images/gallery-03.webp', alt: "Bridegroom's Family", captionEn: "Bridegroom's Family", captionTe: 'వరుని కుటుంబం' },
+        { src: 'assets/images/gallery-04.webp', alt: "Bride's Family", captionEn: "Bride's Family", captionTe: 'వధువు కుటుంబం' },
+        { src: 'assets/images/gallery-05.webp', alt: "The Groom’s Adorable Family", captionEn: "The Groom’s Adorable Family", captionTe: 'వరుని ఆత్మీయ కుటుంబం' },
+        { src: 'assets/images/gallery-06.webp', alt: 'Grandparents of the Bridegroom', captionEn: 'Grandparents of the Bridegroom', captionTe: 'వరుని తాతయ్య, నానమ్మ' },
+        { src: 'assets/images/gallery-07.webp', alt: 'Sisters of the Groom', captionEn: 'Sisters of the Groom', captionTe: 'వరుని సోదరీమణులు' },
+        { src: 'assets/images/gallery-08.webp', alt: 'The Groom’s Cousins', captionEn: 'The Groom’s Cousins 💐', captionTe: 'వరుని బంధుమిత్రులు & కజిన్స్' }
       ]
     },
 

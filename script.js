@@ -175,7 +175,11 @@ document.addEventListener('DOMContentLoaded', () => {
       'assets/images/gallery-01.webp',
       'assets/images/gallery-02.webp',
       'assets/images/gallery-03.webp',
-      'assets/images/gallery-04.webp'
+      'assets/images/gallery-04.webp',
+      'assets/images/gallery-05.webp',
+      'assets/images/gallery-06.webp',
+      'assets/images/gallery-07.webp',
+      'assets/images/gallery-08.webp'
     ];
     warmUrls.forEach(url => {
       const img = new Image();
