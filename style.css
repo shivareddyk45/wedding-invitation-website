@@ -477,11 +477,9 @@ body.km-no-scroll {
    ========================================================================== */
 .km-frame {
   position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: var(--safe);
+  inset: 0;
+  width: 100%;
+  height: 100%;
   z-index: 3;
   pointer-events: none;
   box-sizing: border-box;
@@ -733,13 +731,14 @@ body.km-no-scroll {
   background-image: url('assets/backgrounds/pattu-silk-tile.webp');
   background-repeat: repeat;
   background-size: 180px 180px;
-  padding: calc(var(--km-frame-w) + 1.6rem) 0 calc(var(--km-frame-w) + 2rem);
+  padding: calc(var(--km-frame-w) + 1.6rem) 1rem calc(var(--km-frame-w) + 2rem);
+  width: 100%;
 }
 
 .km-couple__inner {
   position: relative;
   z-index: 2;
-  width: var(--safe);
+  width: 100%;
   margin-inline: auto;
 }
 
@@ -772,8 +771,8 @@ body.km-no-scroll {
 
 .km-couple__card {
   position: relative;
-  width: 220px;
-  max-width: 220px;
+  width: min(84vw, 310px);
+  max-width: 310px;
   margin-inline: auto;
   filter: drop-shadow(0 12px 28px rgba(91, 58, 41, 0.18));
 }
@@ -784,8 +783,8 @@ body.km-no-scroll {
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  max-width: var(--safe);
-  width: clamp(240px, 75vw, 320px);
+  width: 100%;
+  max-width: 100%;
   height: auto;
   z-index: 2;
   object-fit: contain;
@@ -810,7 +809,7 @@ body.km-no-scroll {
 /* Portrait Window Reveal (Fades and rises with scale 0.95 -> 1) */
 .km-couple__portrait-wrap {
   width: 100%;
-  max-width: 220px;
+  max-width: 310px;
   margin-inline: auto;
   opacity: 0;
   transform: translateY(28px) scale(0.95);
@@ -970,24 +969,14 @@ body.km-no-scroll {
 
 .km-countdown__grid {
   position: absolute;
-  top: 52%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 248px;
-  max-width: var(--text-w);
-  height: 24%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-sizing: border-box;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 .km-countdown__unit {
-  position: relative !important;
-  left: auto !important;
-  top: auto !important;
-  width: 56px !important;
-  height: 100% !important;
+  position: absolute;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1617,9 +1606,8 @@ body.km-no-scroll {
 .km-footer__border {
   position: absolute;
   bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: var(--safe);
+  left: 0;
+  width: 100%;
   height: var(--km-frame-w);
   background-image: url('assets/backgrounds/border-rail-bottom.webp');
   background-size: auto 100%;
