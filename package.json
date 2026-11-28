@@ -1,5 +1,11 @@
 {
   "name": "wedding-invitation-website",
   "version": "1.0.0",
-  "private": true
+  "private": true,
+  "scripts": {
+    "test:safe": "playwright test tests/safe-zone.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0"
+  }
 }

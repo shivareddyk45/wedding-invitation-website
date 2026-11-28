@@ -160,10 +160,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  ensureHeroVideoPlays();
-  document.addEventListener('touchstart', ensureHeroVideoPlays, { once: true, passive: true });
-  document.addEventListener('click', ensureHeroVideoPlays, { once: true, passive: true });
-
   function openInvitation() {
     if (!entryScreen || entryScreen.classList.contains('km-entry--closing')) return;
 
@@ -173,13 +169,26 @@ document.addEventListener('DOMContentLoaded', () => {
     // Play hero background video on user interaction
     ensureHeroVideoPlays();
 
+    // Pre-warm lower section assets in the background so gallery and footer are ready
+    const warmUrls = [
+      'assets/banners/footer-card.webp',
+      'assets/images/gallery-01.webp',
+      'assets/images/gallery-02.webp',
+      'assets/images/gallery-03.webp',
+      'assets/images/gallery-04.webp'
+    ];
+    warmUrls.forEach(url => {
+      const img = new Image();
+      img.src = url;
+    });
+
     // Button tactile feedback
     if (openBtn) {
       openBtn.classList.add('km-entry__cta--pressed');
     }
 
     setTimeout(() => {
-      // Crossfade out over ~850ms with subtle scale
+      // Crossfade out over ~450ms with subtle scale
       entryScreen.classList.add('km-entry--closing');
 
       // Trigger hero content entrance simultaneously
@@ -197,13 +206,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
       setTimeout(() => {
         entryScreen.style.display = 'none';
-      }, 850);
+      }, 450);
 
       // Smooth scroll to ceremonial hero
       if (ceremonialHero) {
         ceremonialHero.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
-    }, prefersReducedMotion ? 0 : 120);
+    }, prefersReducedMotion ? 0 : 40);
   }
 
   if (openBtn) {
@@ -296,6 +305,7 @@ document.addEventListener('DOMContentLoaded', () => {
     '.km-couple__unit',
     '.km-couple__divider',
     '.km-countdown__stage',
+    '.km-gallery',
     '.km-toranam-wrap',
     '.km-gallery__parasol',
     '.km-gallery__cell',
@@ -311,7 +321,7 @@ document.addEventListener('DOMContentLoaded', () => {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.02, rootMargin: '0px 0px 360px 0px' });
 
     revealElements.forEach(el => revealObserver.observe(el));
   }
@@ -330,7 +340,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const muhurthamTimestamp = data.getConfirmedCountdownTarget
     ? data.getConfirmedCountdownTarget()
-    : new Date('2026-12-03T00:00:00+05:30').getTime();
+    : new Date('2026-12-03T20:01:00+05:30').getTime();
 
   // One day in milliseconds for day-of window
   const ONE_DAY_MS = 24 * 60 * 60 * 1000;
@@ -416,13 +426,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 1. Path geometry setup
     const anchors = [
-      { id: 0, x: 116, y: 200, side: 'left' },
-      { id: 1, x: 284, y: 500, side: 'right' },
-      { id: 2, x: 116, y: 800, side: 'left' },
-      { id: 3, x: 284, y: 1100, side: 'right' }
+      { id: 0, x: 50, y: 200, side: 'left' },
+      { id: 1, x: 270, y: 500, side: 'right' },
+      { id: 2, x: 50, y: 800, side: 'left' },
+      { id: 3, x: 270, y: 1100, side: 'right' }
     ];
 
-    const startPt = { x: 200, y: 30 };
+    const startPt = { x: 160, y: 30 };
     const curvePoints = [startPt, ...anchors];
 
     let d = `M ${curvePoints[0].x} ${curvePoints[0].y}`;
@@ -449,7 +459,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let nearIcon = false;
       anchors.forEach(a => {
         const dist = Math.hypot(pt.x - a.x, pt.y - a.y);
-        if (dist < 38) nearIcon = true; // stops ~10px short of 56px icon
+        if (dist < 34) nearIcon = true; // stops ~10px short of 48px icon
         if (dist < closestDistances[a.id]) {
           closestDistances[a.id] = dist;
           anchorStepIndices[a.id] = footCounter;
@@ -473,7 +483,7 @@ document.addEventListener('DOMContentLoaded', () => {
         stepsData.push({
           index: footCounter,
           side,
-          xPct: (footX / 400) * 100,
+          xPct: (footX / 320) * 100,
           yPct: (footY / 1200) * 100,
           angle: angle
         });
@@ -589,15 +599,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
           // Staggered text (title, date, venue, map button)
           const items = [
-            { el: ev.title, key: 'title', delay: 0.12 },
-            { el: ev.when, key: 'when', delay: 0.24 },
-            { el: ev.venue, key: 'venue', delay: 0.36 },
-            { el: ev.mapBtn, key: 'map', delay: 0.48 }
+            { el: ev.title, key: 'title', delay: 0.04 },
+            { el: ev.when, key: 'when', delay: 0.08 },
+            { el: ev.venue, key: 'venue', delay: 0.12 },
+            { el: ev.mapBtn, key: 'map', delay: 0.16 }
           ];
 
           items.forEach(it => {
             if (it.el) {
-              const itemP = Math.min(1, Math.max(0, (eventDiff - it.delay) / 0.9));
+              const itemP = Math.min(1, Math.max(0, (eventDiff - it.delay) / 0.55));
               const eased = 1 - Math.pow(1 - itemP, 3);
               const tx = (1 - eased) * (ev.side === 'left' ? -20 : 20);
               it.el.style.setProperty(`--${it.key}-opacity`, itemP.toFixed(2));
@@ -640,7 +650,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function scrubTick() {
       const delta = targetProgress - currentProgress;
       if (Math.abs(delta) > 0.0006) {
-        currentProgress += delta * 0.15;
+        currentProgress += delta * 0.38;
         renderWalk(currentProgress);
         requestAnimationFrame(scrubTick);
       } else {
@@ -1209,7 +1219,7 @@ document.addEventListener('DOMContentLoaded', () => {
       weddingTitle: "THE WEDDING OF",
       groomName: "Nageshwar Reddy",
       brideName: "Neeraja",
-      heroDate: "Thursday, December 3, 2026",
+      heroDate: "December 3, 2026, at 8:01 PM (Night)",
       heroVenue: "DJ USTHAV MAHAL, BHAVANIPURAM,<br>VIJAYAWADA",
 
       coupleTitle: "The Couple",
@@ -1387,5 +1397,44 @@ document.addEventListener('DOMContentLoaded', () => {
       if (e.key === 'Escape') closeMapModal();
     }
   });
+
+  // =========================================================================
+  // 14. SAFE ZONE DEBUG OVERLAY (?debug=safe)
+  // =========================================================================
+  function initSafeZoneDebugOverlay() {
+    const urlParams = new URLSearchParams(window.location.search);
+    if (urlParams.get('debug') !== 'safe') return;
+
+    const overlay = document.createElement('div');
+    overlay.className = 'km-debug-safe-overlay';
+    overlay.setAttribute('aria-hidden', 'true');
+    overlay.setAttribute('data-bleed', '');
+
+    const safeGuide = document.createElement('div');
+    safeGuide.className = 'km-debug-safe-guide';
+    overlay.appendChild(safeGuide);
+
+    const textGuide = document.createElement('div');
+    textGuide.className = 'km-debug-text-guide';
+    overlay.appendChild(textGuide);
+
+    const badge = document.createElement('div');
+    badge.className = 'km-debug-safe-badge';
+    overlay.appendChild(badge);
+
+    function updateBadge() {
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const safeW = safeGuide.offsetWidth;
+      const textW = textGuide.offsetWidth;
+      badge.textContent = `${vw}x${vh} CSS px | safe: ${safeW}px | text: ${textW}px`;
+    }
+
+    document.body.appendChild(overlay);
+    updateBadge();
+    window.addEventListener('resize', updateBadge);
+  }
+
+  initSafeZoneDebugOverlay();
 
 });

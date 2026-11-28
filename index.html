@@ -31,7 +31,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Wedding of Nageshwar Reddy and Neeraja",
-    "startDate": "2026-12-03T00:00:00+05:30",
+    "startDate": "2026-12-03T20:01:00+05:30",
     "endDate": "2026-12-03T23:59:59+05:30",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "eventStatus": "https://schema.org/EventScheduled",
@@ -99,38 +99,37 @@
        1. ENTRY CARD (FULL-SCREEN OVERLAY)
        ============================================== -->
   <aside id="km-entry-screen" class="km-entry" role="dialog" aria-modal="true" aria-label="Wedding Invitation Envelope">
-    <div class="km-entry__veil">
-      <div class="km-entry__card">
-        <!-- Entry Banner Card Artwork -->
-        <img src="assets/banners/entry-card.webp?v=3.0" alt="Traditional Wedding Invitation Scene with Gopuram and Sita Rama Kalyanam" class="km-entry__art" fetchpriority="high" width="480" height="960">
-        
-        <!-- Faint Gold Mandala Watermark -->
-        <img src="assets/images/mandala-gold.webp" alt="" class="km-entry__mandala" aria-hidden="true" width="340" height="340">
+    <div class="km-entry__veil" data-bleed aria-hidden="true"></div>
+    <div class="km-entry__card">
+      <!-- Entry Banner Card Artwork -->
+      <img src="assets/banners/entry-card.webp?v=3.0" alt="" class="km-entry__art" fetchpriority="high" width="480" height="960" data-bleed>
+      
+      <!-- Faint Gold Mandala Watermark -->
+      <img src="assets/images/mandala-gold.webp" alt="" class="km-entry__mandala" aria-hidden="true" width="340" height="340" data-bleed>
 
-        <!-- Entry Typography Content -->
-        <div class="km-entry__content">
-          <!-- Personalized Guest Greeting (from ?to=Name) -->
-          <p id="entry-guest-greeting" class="km-entry__guest-greeting" style="display: none;"></p>
+      <!-- Entry Typography Content -->
+      <div class="km-entry__content safe-zone">
+        <!-- Personalized Guest Greeting (from ?to=Name) -->
+        <p id="entry-guest-greeting" class="km-entry__guest-greeting" style="display: none;"></p>
 
-          <div class="km-entry__group">
-            <p class="km-entry__label" id="entry-label" data-i18n="weddingTitle">THE WEDDING OF</p>
-            <div class="km-entry__names">
-              <span class="km-entry__groom" id="entry-groom" data-i18n="groomName">Nageshwar Reddy</span>
-              <span class="km-entry__amp">&amp;</span>
-              <span class="km-entry__bride" id="entry-bride" data-i18n="brideName">Neeraja</span>
-            </div>
+        <div class="km-entry__group">
+          <p class="km-entry__label" id="entry-label" data-i18n="weddingTitle">THE WEDDING OF</p>
+          <div class="km-entry__names">
+            <span class="km-entry__groom" id="entry-groom" data-i18n="groomName">Nageshwar Reddy</span>
+            <span class="km-entry__amp">&amp;</span>
+            <span class="km-entry__bride" id="entry-bride" data-i18n="brideName">Neeraja</span>
           </div>
-
-          <div class="km-entry__group km-entry__meta">
-            <p class="km-entry__date" id="entry-date">THURSDAY, DECEMBER 3, 2026</p>
-            <p class="km-entry__city" id="entry-venue" data-i18n="venueAddress">DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA</p>
-          </div>
-
-          <!-- Pulsing Shimmer Pill Button -->
-          <button id="km-open-btn" class="km-entry__cta" aria-label="Open the wedding invitation" type="button">
-            <span class="km-entry__cta-inner" id="entry-open-text">OPEN INVITATION</span>
-          </button>
         </div>
+
+        <div class="km-entry__group km-entry__meta">
+          <p class="km-entry__date" id="entry-date">THURSDAY, DECEMBER 3, 2026</p>
+          <p class="km-entry__city" id="entry-venue" data-i18n="venueAddress">DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA</p>
+        </div>
+
+        <!-- Pulsing Shimmer Pill Button -->
+        <button id="km-open-btn" class="km-entry__cta" aria-label="Open the wedding invitation" type="button">
+          <span class="km-entry__cta-inner" id="entry-open-text">OPEN INVITATION</span>
+        </button>
       </div>
     </div>
   </aside>
@@ -146,23 +145,23 @@
            ============================================== -->
       <header id="ceremonial-hero" class="km-section km-hero-section">
         <!-- Dedicated Background Video Container for Page 2 -->
-        <div class="km-hero__video-container" aria-hidden="true">
+        <div class="km-hero__video-container" aria-hidden="true" data-bleed>
           <video
             id="hero-procession-video"
             class="km-hero__video"
-            autoplay
             loop
             muted
             playsinline
-            preload="auto"
+            preload="none"
             poster="assets/images/hero-poster.webp"
+            data-bleed
           >
             <source src="assets/videos/hero-procession-bg-2x-v2.mp4" type="video/mp4">
             <source src="assets/videos/hero-procession-bg-v2.mp4" type="video/mp4">
           </video>
         </div>
 
-        <div class="km-container km-hero__inner">
+        <div class="km-container safe-zone km-hero__inner">
           <!-- Ganesha Invocation -->
           <p class="km-hero__invocation km-hero-stagger" style="--stagger: 0;" id="hero-invocation" data-i18n="invitationTop">|| Shree Ganeshay Namah ||</p>
 
@@ -172,7 +171,7 @@
             <span id="hero-bride" data-i18n="brideName">Neeraja</span>
           </h1>
 
-          <p class="km-hero__date km-hero-stagger" style="--stagger: 2;" id="hero-date" data-i18n="heroDate">Thursday, December 3, 2026</p>
+          <p class="km-hero__date km-hero-stagger" style="--stagger: 2;" id="hero-date" data-i18n="heroDate">December 3, 2026, at 8:01 PM (Night)</p>
           <p class="km-hero__venue km-hero-stagger" style="--stagger: 3;">
             <em id="hero-venue-lead">at</em> <span id="hero-venue" data-i18n="heroVenue">DJ USTHAV MAHAL, BHAVANIPURAM,<br>VIJAYAWADA</span>
           </p>
@@ -184,7 +183,7 @@
            ============================================== -->
       <section id="the-couple" class="km-section km-couple" aria-label="The Couple">
         <!-- Repeating Border Frame Motif -->
-        <div class="km-frame" aria-hidden="true">
+        <div class="km-frame" aria-hidden="true" data-frame>
           <div class="km-frame-corner km-frame-corner--tl"></div>
           <div class="km-frame-corner km-frame-corner--tr"></div>
           <div class="km-frame-corner km-frame-corner--bl"></div>
@@ -195,7 +194,7 @@
           <div class="km-frame-rail km-frame-rail--right"></div>
         </div>
 
-        <div class="km-container km-couple__inner">
+        <div class="km-container safe-zone km-couple__inner">
           <div class="km-section-head">
             <h2 class="km-couple__heading" id="couple-heading" data-i18n="coupleTitle">The Couple</h2>
             <p class="km-couple__sub" id="couple-subline" data-i18n="coupleSubtitle">Two families, many blessings, one timeless celebration.</p>
@@ -205,11 +204,11 @@
           <article class="km-couple__unit km-couple__unit--groom" id="groom-card">
             <div class="km-couple__card">
               <!-- Peacock Arch Overlay Graphic -->
-              <img src="assets/images/peacock-arch.webp" alt="" class="km-couple__ornament km-couple__peacock" aria-hidden="true" width="340" height="240">
+              <img src="assets/images/peacock-arch.webp" alt="" class="km-couple__ornament km-couple__peacock" aria-hidden="true" width="340" height="240" loading="lazy" decoding="async" data-bleed>
               
               <!-- Arch Photo Window with Mirrored Scalloped Mask -->
               <div class="km-couple__photo-window km-couple__photo-window--groom km-couple__portrait-wrap">
-                <img id="groom-photo" src="assets/images/groom-portrait.webp" alt="Portrait of Groom Nageshwar Reddy" class="km-couple__photo" width="300" height="380" loading="lazy">
+                <img id="groom-photo" src="assets/images/groom-portrait.webp" alt="Portrait of Groom Nageshwar Reddy" class="km-couple__photo" width="300" height="380" loading="lazy" decoding="async">
               </div>
             </div>
 
@@ -225,18 +224,18 @@
 
           <!-- Authentic Gold Divider -->
           <div class="km-divider-wrap km-couple__divider" aria-hidden="true">
-            <img src="assets/images/gold-divider.webp" alt="" class="km-divider-img" width="220" height="22">
+            <img src="assets/images/gold-divider.webp" alt="" class="km-divider-img" width="220" height="22" loading="lazy" decoding="async">
           </div>
 
           <!-- Bride: Neeraja -->
           <article class="km-couple__unit km-couple__unit--bride" id="bride-card">
             <div class="km-couple__card">
               <!-- Peacock Arch Graphic Overlay -->
-              <img src="assets/images/peacock-arch.webp" alt="" class="km-couple__ornament km-couple__ornament--bride km-couple__peacock" aria-hidden="true" width="340" height="240">
+              <img src="assets/images/peacock-arch.webp" alt="" class="km-couple__ornament km-couple__ornament--bride km-couple__peacock" aria-hidden="true" width="340" height="240" loading="lazy" decoding="async" data-bleed>
               
               <!-- Arch Photo Window with Regular Scalloped Mask -->
               <div class="km-couple__photo-window km-couple__photo-window--bride km-couple__portrait-wrap">
-                <img id="bride-photo" src="assets/images/bride-portrait.webp" alt="Portrait of Bride Neeraja" class="km-couple__photo" width="300" height="380" loading="lazy">
+                <img id="bride-photo" src="assets/images/bride-portrait.webp" alt="Portrait of Bride Neeraja" class="km-couple__photo" width="300" height="380" loading="lazy" decoding="async">
               </div>
             </div>
 
@@ -256,25 +255,25 @@
            4. COUNTDOWN (OUR MUHURTHAM IN)
            ============================================== -->
       <section id="muhurtham-countdown" class="km-section km-countdown" aria-label="Muhurtham Countdown">
-        <div class="km-countdown__stage">
+        <div class="km-countdown__stage safe-zone">
           <!-- Carved Stone Temple Facade Backdrop -->
-          <picture>
+          <picture data-bleed>
             <source media="(max-width: 600px)" srcset="assets/images/countdown-wall-sm.webp">
-            <img src="assets/images/countdown-wall.webp" alt="Carved Stone Temple Architectural Wall with Elephant Pillars" class="km-countdown__panel" width="480" height="260" loading="lazy">
+            <img src="assets/images/countdown-wall.webp" alt="" class="km-countdown__panel" width="480" height="260" loading="lazy" decoding="async" data-bleed>
           </picture>
 
           <!-- Live Muhurtham Niches with Digit Animation Containers -->
           <div class="km-countdown__grid" id="countdown-grid">
-            <div class="km-countdown__unit" style="left: 16.17%; width: 11.5%; top: 52%; height: 24%;" aria-label="Days remaining">
+            <div class="km-countdown__unit" aria-label="Days remaining">
               <span id="countdown-days" class="km-countdown__value">00</span>
             </div>
-            <div class="km-countdown__unit" style="left: 34.68%; width: 11.5%; top: 52%; height: 24%;" aria-label="Hours remaining">
+            <div class="km-countdown__unit" aria-label="Hours remaining">
               <span id="countdown-hours" class="km-countdown__value">00</span>
             </div>
-            <div class="km-countdown__unit" style="left: 53.19%; width: 11.5%; top: 52%; height: 24%;" aria-label="Minutes remaining">
+            <div class="km-countdown__unit" aria-label="Minutes remaining">
               <span id="countdown-minutes" class="km-countdown__value">00</span>
             </div>
-            <div class="km-countdown__unit" style="left: 71.19%; width: 11.5%; top: 52%; height: 24%;" aria-label="Seconds remaining">
+            <div class="km-countdown__unit" aria-label="Seconds remaining">
               <span id="countdown-seconds" class="km-countdown__value">00</span>
             </div>
           </div>
@@ -291,10 +290,10 @@
            ============================================== -->
       <section id="wedding-journey" class="km-section km-events" aria-label="Wedding Journey">
         <!-- Seamless Kolam Tile Texture Backdrop -->
-        <div class="km-events__kolam" aria-hidden="true"></div>
+        <div class="km-events__kolam" aria-hidden="true" data-bleed></div>
 
         <!-- Repeating Pattern Border Frame -->
-        <div class="km-frame" aria-hidden="true">
+        <div class="km-frame" aria-hidden="true" data-frame>
           <div class="km-frame-corner km-frame-corner--tl"></div>
           <div class="km-frame-corner km-frame-corner--tr"></div>
           <div class="km-frame-corner km-frame-corner--bl"></div>
@@ -305,16 +304,16 @@
           <div class="km-frame-rail km-frame-rail--right"></div>
         </div>
 
-        <div class="km-container km-events__inner">
+        <div class="km-container safe-zone km-events__inner">
           <div class="km-section-head">
             <h2 class="km-events__heading" id="journey-heading" data-i18n="journeyTitle">The Wedding Journey</h2>
             <p class="km-events__sub" id="journey-subline" data-i18n="journeySubtitle">Walk with us, function to function, to the sacred hour.</p>
           </div>
 
-          <div class="km-events__stage" style="aspect-ratio: 400 / 1200;">
+          <div class="km-events__stage" style="aspect-ratio: 320 / 1200;">
             <!-- Hidden SVG Reference for Path & Step Geometry -->
-            <svg class="km-events__svg" viewBox="0 0 400 1200" preserveAspectRatio="none" aria-hidden="true">
-              <path class="km-events__path" d="M 200 30 C 200 115, 116 115, 116 200 C 116 350, 284 350, 284 500 C 284 650, 116 650, 116 800 C 116 950, 284 950, 284 1100" fill="none" stroke="none" />
+            <svg class="km-events__svg" viewBox="0 0 320 1200" preserveAspectRatio="none" aria-hidden="true">
+              <path class="km-events__path" d="M 160 30 C 160 115, 50 115, 50 200 C 50 350, 270 350, 270 500 C 270 650, 50 650, 50 800 C 50 950, 270 950, 270 1100" fill="none" stroke="none" />
             </svg>
 
             <!-- Dynamic Programmatic Footsteps Container -->
@@ -323,7 +322,7 @@
             <!-- Event 1: Mehendi (Medallion Left, Text Right) -->
             <div class="km-events__row km-events__row--even" id="event-mehendi" data-event-idx="0">
               <div class="km-events__medallion km-events__medallion--left" aria-hidden="true">
-                <img src="assets/images/event-mehendi.webp" alt="Mehendi" class="km-events__medallion-img" width="56" height="56">
+                <img src="assets/images/event-mehendi.webp" alt="Mehendi" class="km-events__medallion-img" width="56" height="56" loading="lazy" decoding="async">
               </div>
               <div class="km-events__card km-events__card--right">
                 <h3 class="km-events__name" data-i18n="mehendiTitle">Mehendi</h3>
@@ -348,14 +347,14 @@
                 </button>
               </div>
               <div class="km-events__medallion km-events__medallion--right" aria-hidden="true">
-                <img src="assets/images/event-haldi-bowl.webp" alt="Haldi &amp; Sangeet" class="km-events__medallion-img" width="56" height="56">
+                <img src="assets/images/event-haldi-bowl.webp" alt="Haldi &amp; Sangeet" class="km-events__medallion-img" width="56" height="56" loading="lazy" decoding="async">
               </div>
             </div>
 
             <!-- Event 3: Telugu Wedding (Medallion Left, Text Right) -->
             <div class="km-events__row km-events__row--even" id="event-telugu" data-event-idx="2">
               <div class="km-events__medallion km-events__medallion--left" aria-hidden="true">
-                <img src="assets/images/event-nadaswaram.webp" alt="Telugu Wedding" class="km-events__medallion-img" width="56" height="56">
+                <img src="assets/images/event-nadaswaram.webp" alt="Telugu Wedding" class="km-events__medallion-img" width="56" height="56" loading="lazy" decoding="async">
               </div>
               <div class="km-events__card km-events__card--right">
                 <h3 class="km-events__name" data-i18n="teluguWeddingTitle">Telugu Wedding</h3>
@@ -380,7 +379,7 @@
                 </button>
               </div>
               <div class="km-events__medallion km-events__medallion--right" aria-hidden="true">
-                <img src="assets/images/event-nadaswaram.webp" alt="Kodava Ceremony" class="km-events__medallion-img" width="56" height="56">
+                <img src="assets/images/event-nadaswaram.webp" alt="Kodava Ceremony" class="km-events__medallion-img" width="56" height="56" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -392,14 +391,14 @@
            ============================================== -->
       <section id="photo-gallery" class="km-section km-gallery" aria-label="Photo Gallery">
         <!-- Hanging Toranam Strip at Top Edge -->
-        <div class="km-toranam-wrap" aria-hidden="true">
-          <img src="assets/banners/toranam-strip.webp" alt="" class="km-toranam-img" width="480" height="64">
+        <div class="km-toranam-wrap" aria-hidden="true" data-bleed>
+          <img src="assets/banners/toranam-strip.webp" alt="" class="km-toranam-img" width="480" height="64" loading="lazy" decoding="async" data-bleed>
         </div>
 
         <!-- Traditional Parasol Peeking In at Top Left -->
-        <img src="assets/images/gallery-parasol.webp" alt="" class="km-gallery__parasol" aria-hidden="true" width="90" height="90">
+        <img src="assets/images/gallery-parasol.webp" alt="" class="km-gallery__parasol" aria-hidden="true" width="90" height="90" loading="lazy" decoding="async" data-bleed>
 
-        <div class="km-container km-gallery__stage">
+        <div class="km-container safe-zone km-gallery__stage">
           <div class="km-section-head">
             <h2 class="km-gallery__heading" id="gallery-heading" data-i18n="galleryTitle">Before the Vows</h2>
             <p class="km-gallery__sub" id="gallery-subline" data-i18n="gallerySubtitle">Little moments from the years that brought us here.</p>
@@ -409,43 +408,43 @@
           <div class="km-gallery__grid" id="gallery-grid">
             <!-- Photos 1 to 10 will be dynamically bound or preserved with neutral alt text -->
             <button type="button" class="km-gallery__cell km-gallery__cell--feature" data-index="0" aria-label="Open photo 1 in lightbox">
-              <img src="assets/images/gallery-01.webp" alt="Sacred Floral Mandap" class="km-gallery__img" loading="lazy" width="460" height="288">
+              <img src="assets/images/gallery-01.webp" alt="Sacred Floral Mandap" class="km-gallery__img" loading="eager" decoding="async" width="460" height="288">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="1" aria-label="Open photo 2 in lightbox">
-              <img src="assets/images/gallery-02.webp" alt="Ceremonial Walk" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-02.webp" alt="Ceremonial Walk" class="km-gallery__img" loading="eager" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="2" aria-label="Open photo 3 in lightbox">
-              <img src="assets/images/gallery-03.webp" alt="Smiles &amp; Festivity" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-03.webp" alt="Smiles &amp; Festivity" class="km-gallery__img" loading="eager" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="3" aria-label="Open photo 4 in lightbox">
-              <img src="assets/images/gallery-04.webp" alt="Evening Gala" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-04.webp" alt="Evening Gala" class="km-gallery__img" loading="eager" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="4" aria-label="Open photo 5 in lightbox">
-              <img src="assets/images/gallery-05.webp" alt="Candid Radiance" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-05.webp" alt="Candid Radiance" class="km-gallery__img" loading="lazy" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="5" aria-label="Open photo 6 in lightbox">
-              <img src="assets/images/gallery-06.webp" alt="Celebration Beats" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-06.webp" alt="Celebration Beats" class="km-gallery__img" loading="lazy" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="6" aria-label="Open photo 7 in lightbox">
-              <img src="assets/images/gallery-07.webp" alt="Garland Exchange" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-07.webp" alt="Garland Exchange" class="km-gallery__img" loading="lazy" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="7" aria-label="Open photo 8 in lightbox">
-              <img src="assets/images/gallery-08.webp" alt="Cherished Blessings" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-08.webp" alt="Cherished Blessings" class="km-gallery__img" loading="lazy" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell" data-index="8" aria-label="Open photo 9 in lightbox">
-              <img src="assets/images/gallery-09.webp" alt="Together in Joy" class="km-gallery__img" loading="lazy" width="220" height="250">
+              <img src="assets/images/gallery-09.webp" alt="Together in Joy" class="km-gallery__img" loading="lazy" decoding="async" width="220" height="250">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
             <button type="button" class="km-gallery__cell km-gallery__cell--feature" data-index="9" aria-label="Open photo 10 in lightbox">
-              <img src="assets/images/gallery-10.webp" alt="Serene Reflections" class="km-gallery__img" loading="lazy" width="460" height="288">
+              <img src="assets/images/gallery-10.webp" alt="Serene Reflections" class="km-gallery__img" loading="lazy" decoding="async" width="460" height="288">
               <span class="km-gallery__zoom-badge" aria-hidden="true">🔍</span>
             </button>
           </div>
@@ -458,9 +457,9 @@
       <footer id="final-blessings" class="km-section km-footer">
         <div class="km-footer__card">
           <!-- Authentic Footer Card Artwork -->
-          <img src="assets/banners/footer-card.webp" alt="Sacred Sita Rama Kalyanam and Temple Gopuram" class="km-footer__art" loading="lazy" width="480" height="960">
+          <img src="assets/banners/footer-card.webp" alt="" class="km-footer__art" loading="eager" decoding="async" width="480" height="960" data-bleed>
 
-          <div class="km-footer__greeting">
+          <div class="km-footer__greeting safe-zone">
             <p class="km-footer__greet-lead" id="footer-lead" data-i18n="footerPresence">We await your gracious presence</p>
             <h2 class="km-footer__greet-main" id="footer-main" data-i18n="footerBlessings">and your blessings</h2>
 
@@ -488,7 +487,7 @@
           </div>
 
           <!-- Bottom Golden Border Rail -->
-          <div class="km-footer__border" aria-hidden="true">
+          <div class="km-footer__border" aria-hidden="true" data-frame>
             <div class="km-frame-rail km-frame-rail--bottom"></div>
           </div>
         </div>
@@ -503,8 +502,8 @@
 
   <!-- Fullscreen Lightbox Modal for Photo Gallery -->
   <div id="gallery-lightbox" class="km-modal km-lightbox-modal" aria-hidden="true" role="dialog" aria-label="Photo Lightbox">
-    <div class="km-modal__backdrop"></div>
-    <div class="km-lightbox__stage">
+    <div class="km-modal__backdrop" data-bleed></div>
+    <div class="km-lightbox__stage safe-zone">
       <button id="lightbox-close" class="km-lightbox__close" aria-label="Close Lightbox" type="button">
         <img src="assets/icons/lightbox-close.svg" alt="" width="20" height="20">
       </button>
@@ -523,8 +522,8 @@
 
   <!-- Venue Map Modal -->
   <div id="map-modal" class="km-modal" aria-hidden="true" role="dialog" aria-label="Venue Location Map">
-    <div class="km-modal__backdrop"></div>
-    <div class="km-modal__card">
+    <div class="km-modal__backdrop" data-bleed></div>
+    <div class="km-modal__card safe-zone">
       <button id="map-modal-close" class="km-modal__close-btn" aria-label="Close Map" type="button">&times;</button>
       <h3 id="map-event-title" class="km-modal__title" data-i18n="mapVenueTitle">Ceremony Venue</h3>
       <p id="map-event-loc" class="km-modal__subtitle" data-i18n="venueAddress">DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA</p>
@@ -556,8 +555,8 @@
 
   <!-- Add to Calendar Popover / Bottom Sheet Modal -->
   <div id="calendar-modal" class="km-modal km-calendar-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="calendar-modal-title">
-    <div class="km-modal__backdrop" id="calendar-modal-backdrop"></div>
-    <div class="km-modal__card km-calendar-card" role="document">
+    <div class="km-modal__backdrop" id="calendar-modal-backdrop" data-bleed></div>
+    <div class="km-modal__card km-calendar-card safe-zone" role="document">
       <div class="km-calendar-card__drag-handle" aria-hidden="true"></div>
       <button id="calendar-modal-close" class="km-modal__close-btn" aria-label="Close" type="button">&times;</button>
       

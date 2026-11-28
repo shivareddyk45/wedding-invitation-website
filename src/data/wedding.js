@@ -75,8 +75,8 @@
 
     weddingDate: {
       dateISO: '2026-12-03',
-      startISO: '2026-12-03T00:00:00+05:30',
-      time: 'TODO_CONFIRM',
+      startISO: '2026-12-03T20:01:00+05:30',
+      time: '8:01 PM',
       timeZone: TIMEZONE
     },
 
@@ -108,7 +108,7 @@
     },
 
     countdown: {
-      targetIso: '2026-12-03T00:00:00+05:30',
+      targetIso: '2026-12-03T20:01:00+05:30',
       titleEn: 'OUR MUHURTHAM IN',
       titleTe: 'మా ముహూర్తం'
     },
@@ -126,9 +126,9 @@
             te: 'కళ్యాణం'
           },
           dateISO: '2026-12-03',
-          startISO: '2026-12-03T00:00:00+05:30',
+          startISO: '2026-12-03T20:01:00+05:30',
           endISO: '2026-12-03T23:59:59+05:30',
-          time: 'TODO_CONFIRM',
+          time: '8:01 PM',
           venueRef: venue,
           icon: 'assets/images/event-saptapadi.webp',
           enabled: true
@@ -338,11 +338,7 @@
     },
 
     getConfirmedCountdownTarget: function () {
-      if (this.weddingDate.time === 'TODO_CONFIRM') {
-        console.warn('[WEDDING_DATA] Wedding start time is TODO_CONFIRM. Using 00:00:00 IST on 3 Dec 2026 as countdown target.');
-        return new Date('2026-12-03T00:00:00+05:30').getTime();
-      }
-      return new Date(this.weddingDate.startISO).getTime();
+      return new Date(this.countdown?.targetIso || this.weddingDate?.startISO || '2026-12-03T20:01:00+05:30').getTime();
     },
 
     getEnabledEvents: function () {
