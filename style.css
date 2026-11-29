@@ -1424,12 +1424,17 @@ body.km-no-scroll {
   text-wrap: balance;
 }
 
+.km-gallery .km-container,
+.km-gallery__stage {
+  width: min(94vw, 360px);
+  max-width: 360px;
+}
+
 .km-gallery__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(8px, 2.2vw, 12px);
-  width: var(--safe);
-  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 3vw, 18px);
+  width: 100%;
   margin: 0 auto;
   box-sizing: border-box;
 }
@@ -1438,15 +1443,16 @@ body.km-no-scroll {
 .km-gallery__cell {
   position: relative;
   overflow: hidden;
-  border: 3px solid #fffdf8;
+  border: 3.5px solid #fffdf8;
   outline: 1.2px solid var(--km-gold);
-  border-radius: 4px;
+  border-radius: 6px;
   padding: 0;
   margin: 0;
   background: #fff;
+  width: 100%;
   aspect-ratio: 3 / 2;
   cursor: pointer;
-  box-shadow: 0 5px 16px rgba(91, 58, 41, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+  box-shadow: 0 6px 20px rgba(91, 58, 41, 0.18), inset 0 0 0 1px rgba(255, 255, 255, 0.85);
   opacity: 0;
   transform: translateY(20px);
   transition: opacity 0.4s var(--km-ease-reveal), transform 0.4s var(--km-ease-reveal), box-shadow 0.3s ease, border-color 0.3s ease;
@@ -1467,18 +1473,35 @@ body.km-no-scroll {
 /* Premier Feature Cell: First image in a single row */
 .km-gallery__cell--feature,
 .km-gallery__cell:first-child {
-  grid-column: 1 / -1;
-  aspect-ratio: 3 / 2;
-  border: 3.5px solid #fffdf8;
+  border: 4px solid #fffdf8;
   outline: 1.5px solid var(--km-gold);
-  box-shadow: 0 8px 24px rgba(91, 58, 41, 0.2), inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 28px rgba(91, 58, 41, 0.24), inset 0 0 0 1px rgba(255, 255, 255, 0.9);
 }
 
-/* 8th Image: Centered in the 5th row */
-.km-gallery__cell:last-child {
-  grid-column: 1 / -1;
-  width: calc(50% - (clamp(8px, 2.2vw, 12px) / 2));
-  margin-inline: auto;
+/* Responsive Desktop & Tablet Layout (>=768px) */
+@media (min-width: 768px) {
+  .km-gallery .km-container,
+  .km-gallery__stage {
+    width: min(92vw, 760px);
+    max-width: 760px;
+  }
+
+  .km-gallery__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .km-gallery__cell--feature,
+  .km-gallery__cell:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .km-gallery__cell:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 8px);
+    margin-inline: auto;
+  }
 }
 
 .km-gallery__img {
