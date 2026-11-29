@@ -26,7 +26,7 @@ Event Title (Telugu)      : పెల్లికోడుకు చేయాడ
 Date & Time (English)     : 30th November 2026 · 9:00 AM 
 Date & Time (Telugu)      : 2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు
 Venue Name & Address      : Ravichettu Bazar , Dondapadu
-Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
+Google Maps Location Link : https://maps.app.goo.gl/mrQm8bHHuav435yv7?g_st=ac
 Icon / Motif              : assets/images/event-pellikoduku.webp
 
 
@@ -39,7 +39,7 @@ Event Title (Telugu)      : హల్దీ
 Date & Time (English)     : 2nd December 2026 · 11:30 AM
 Date & Time (Telugu)      : 2 డిసెంబర్ 2026 · ఉదయం 11:30 గంటలకు
 Venue Name & Address      : Ravichettu Bazar , Dondapadu
-Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
+Google Maps Location Link : https://maps.app.goo.gl/mrQm8bHHuav435yv7?g_st=ac
 Icon / Motif              : assets/images/event-haldi-bowl.webp
 
 ================================================================================
@@ -51,7 +51,7 @@ Event Title (Telugu)      : దేవుడికి పెట్టుకోవ
 Date & Time (English)     : 3rd December 2026 · 11:30 AM onwards
 Date & Time (Telugu)      : 3 డిసెంబర్ 2026 · ఉదయం 9:30 గంటలకు
 Venue Name & Address      : Ravichettu Bazar , Dondapadu
-Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
+Google Maps Location Link : https://maps.app.goo.gl/mrQm8bHHuav435yv7?g_st=ac
 Icon / Motif              : assets/images/event-naivedya.webp
 
 ================================================================================

@@ -46,9 +46,9 @@
     fullText: 'Ravichettu Bazar, Dondapadu',
     fullTextUppercase: 'RAVICHETTU BAZAR, DONDAPADU',
     mapsQuery: 'Ravichettu Bazar, Dondapadu',
-    mapsUrl: 'https://maps.app.goo.gl/kWwubFrxRcYRc8jT6',
+    mapsUrl: 'https://maps.app.goo.gl/mrQm8bHHuav435yv7?g_st=ac',
     embedUrl: 'https://maps.google.com/maps?q=Ravichettu+Bazar,+Dondapadu&t=&z=15&ie=UTF8&iwloc=&output=embed',
-    directionsUrl: 'https://maps.app.goo.gl/kWwubFrxRcYRc8jT6'
+    directionsUrl: 'https://maps.app.goo.gl/mrQm8bHHuav435yv7?g_st=ac'
   };
 
   const WEDDING_DATA = {
