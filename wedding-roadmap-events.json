@@ -26,7 +26,7 @@
         "mapQuery": "Ravichettu+Bazar+Dondapadu",
         "mapUrl": "https://maps.app.goo.gl/kWwubFrxRcYRc8jT6"
       },
-      "icon": "assets/images/event-mehendi.webp"
+      "icon": "assets/images/event-pellikoduku.webp"
     },
     {
       "id": "event-haldi",
@@ -62,7 +62,7 @@
         "mapQuery": "Ravichettu+Bazar+Dondapadu",
         "mapUrl": "https://maps.app.goo.gl/kWwubFrxRcYRc8jT6"
       },
-      "icon": "assets/images/event-nadaswaram.webp"
+      "icon": "assets/images/event-naivedya.webp"
     },
     {
       "id": "event-telugu",

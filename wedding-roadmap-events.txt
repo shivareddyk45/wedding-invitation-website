@@ -27,7 +27,7 @@ Date & Time (English)     : 30th November 2026 · 9:00 AM
 Date & Time (Telugu)      : 2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు
 Venue Name & Address      : Ravichettu Bazar , Dondapadu
 Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
-Icon / Motif              : assets/images/event-mehendi.webp
+Icon / Motif              : assets/images/event-pellikoduku.webp
 
 
 ================================================================================
@@ -52,7 +52,7 @@ Date & Time (English)     : 3rd December 2026 · 11:30 AM onwards
 Date & Time (Telugu)      : 3 డిసెంబర్ 2026 · ఉదయం 9:30 గంటలకు
 Venue Name & Address      : Ravichettu Bazar , Dondapadu
 Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
-Icon / Motif              : assets/images/event-nadaswaram.webp
+Icon / Motif              : assets/images/event-naivedya.webp
 
 ================================================================================
 EVENT 4: TELUGU WEDDING (MAIN MUHURTHAM)
@@ -86,9 +86,11 @@ Icon / Motif              : assets/images/event-nadaswaram.webp
 
 ================================================================================
 AVAILABLE ICONS LIST:
-- assets/images/event-mehendi.webp     (Mehendi cone & hands)
-- assets/images/event-haldi-bowl.webp  (Haldi bowl & turmeric)
-- assets/images/event-saptapadi.webp   (Saptapadi / Sacred fire steps)
-- assets/images/event-nadaswaram.webp  (Nadaswaram & traditional instruments)
-- assets/images/dholak_icon.svg        (Dholak / Sangeet musical drum)
+- assets/images/event-pellikoduku.webp  (Pellikoduku Groom Pagdi, Kalgi & Stole)
+- assets/images/event-haldi-bowl.webp   (Haldi Bowl with Turmeric, Roots & Flowers)
+- assets/images/event-naivedya.webp     (Naivedya Samarpana Pooja Thali with Deepam & Prasadam)
+- assets/images/event-saptapadi.webp    (Telugu Wedding Sacred Kalash & Mangalasutram)
+- assets/images/event-mehendi.webp      (Mehendi cone & floral hands)
+- assets/images/event-nadaswaram.webp   (Nadaswaram & traditional instruments)
+- assets/images/dholak_icon.svg         (Dholak / Sangeet musical drum)
 ================================================================================

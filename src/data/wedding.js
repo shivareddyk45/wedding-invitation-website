@@ -146,7 +146,7 @@
           timeEn: '30th November 2026 · 9:00 AM',
           timeTe: '2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు',
           venueRef: dondapaduVenue,
-          icon: 'assets/images/event-mehendi.webp',
+          icon: 'assets/images/event-pellikoduku.webp',
           enabled: true
         },
         {
@@ -178,7 +178,7 @@
           timeEn: '3rd December 2026 · 11:30 AM onwards',
           timeTe: '2026 డిసెంబర్ 3 · ఉదయం 11:30 గంటల నుండి',
           venueRef: dondapaduVenue,
-          icon: 'assets/images/event-nadaswaram.webp',
+          icon: 'assets/images/event-naivedya.webp',
           enabled: true
         },
         {

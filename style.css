@@ -1183,9 +1183,10 @@ body.km-no-scroll {
 }
 
 .km-events__medallion-img {
-  width: 76%;
-  height: 76%;
+  width: 86%;
+  height: 86%;
   object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(91, 58, 41, 0.15));
 }
 
 /* Event Cards: max 44% of --text-w (~118px) */
