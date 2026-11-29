@@ -11,19 +11,20 @@
   },
   "events": [
     {
-      "id": "event-mehendi",
+      "id": "event-pellikoduku",
       "enabled": true,
       "title": {
-        "en": "Mehendi",
-        "te": "మెహందీ"
+        "en": "Pellikoduku",
+        "te": "పెళ్లికొడుకు చేయడం"
       },
       "dateAndTime": {
-        "en": "24th February 2026 · 5:00 PM onwards",
-        "te": "2026 ఫిబ్రవరి 24 · సాయంత్రం 5:00 గంటల నుండి"
+        "en": "30th November 2026 · 9:00 AM",
+        "te": "2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు"
       },
       "venue": {
-        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
-        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+        "name": "Ravichettu Bazar, Dondapadu",
+        "mapQuery": "Ravichettu+Bazar+Dondapadu",
+        "mapUrl": "https://maps.app.goo.gl/kWwubFrxRcYRc8jT6"
       },
       "icon": "assets/images/event-mehendi.webp"
     },
@@ -31,18 +32,37 @@
       "id": "event-haldi",
       "enabled": true,
       "title": {
-        "en": "Haldi & Sangeet",
-        "te": "హల్దీ & సంగీత్"
+        "en": "Haldi",
+        "te": "హల్దీ"
       },
       "dateAndTime": {
-        "en": "25th February 2026 · 10:48 AM",
-        "te": "2026 ఫిబ్రవరి 25 · ఉదయం 10:48 గంటలకు"
+        "en": "2nd December 2026 · 11:30 AM",
+        "te": "2026 డిసెంబర్ 2 · ఉదయం 11:30 గంటలకు"
       },
       "venue": {
-        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
-        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+        "name": "Ravichettu Bazar, Dondapadu",
+        "mapQuery": "Ravichettu+Bazar+Dondapadu",
+        "mapUrl": "https://maps.app.goo.gl/kWwubFrxRcYRc8jT6"
       },
       "icon": "assets/images/event-haldi-bowl.webp"
+    },
+    {
+      "id": "event-naivedya",
+      "enabled": true,
+      "title": {
+        "en": "Naivedya Samarpana",
+        "te": "దేవుడికి పెట్టుకోవడం"
+      },
+      "dateAndTime": {
+        "en": "3rd December 2026 · 11:30 AM onwards",
+        "te": "2026 డిసెంబర్ 3 · ఉదయం 11:30 గంటల నుండి"
+      },
+      "venue": {
+        "name": "Ravichettu Bazar, Dondapadu",
+        "mapQuery": "Ravichettu+Bazar+Dondapadu",
+        "mapUrl": "https://maps.app.goo.gl/kWwubFrxRcYRc8jT6"
+      },
+      "icon": "assets/images/event-nadaswaram.webp"
     },
     {
       "id": "event-telugu",
@@ -57,26 +77,10 @@
       },
       "venue": {
         "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
-        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA",
+        "mapUrl": "https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
       },
       "icon": "assets/images/event-saptapadi.webp"
-    },
-    {
-      "id": "event-kodava",
-      "enabled": true,
-      "title": {
-        "en": "Kodava Ceremony",
-        "te": "కొడవ సాంప్రదాయ వేడుక"
-      },
-      "dateAndTime": {
-        "en": "26th February 2026 — Evening · 6:30 PM onwards",
-        "te": "2026 ఫిబ్రవరి 26 · సాయంత్రం 6:30 గంటల నుండి"
-      },
-      "venue": {
-        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
-        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
-      },
-      "icon": "assets/images/event-nadaswaram.webp"
     }
   ]
 }

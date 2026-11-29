@@ -684,7 +684,8 @@ document.addEventListener('DOMContentLoaded', () => {
       e.stopPropagation();
       const eventName = btn.getAttribute('data-event') || 'Ceremony';
       const location = btn.getAttribute('data-location') || 'DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA';
-      openMapModal(eventName, location);
+      const mapUrl = btn.getAttribute('data-map-url');
+      openMapModal(eventName, location, mapUrl);
     });
   });
 
@@ -700,7 +701,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const externalMapsBtn = document.getElementById('external-maps-btn');
   const directionsMapsBtn = document.getElementById('directions-maps-btn');
 
-  function openMapModal(eventName, location) {
+  function openMapModal(eventName, location, customMapUrl) {
     const venueData = data.venue || {};
     const titleText = eventName ? `${eventName} Venue` : (data.i18n?.[currentLang]?.ceremonyVenue || 'Ceremony Venue');
     const locText = location || venueData.fullTextUppercase;
@@ -713,10 +714,10 @@ document.addEventListener('DOMContentLoaded', () => {
       mapModalIframe.src = `https://maps.google.com/maps?q=${encodedLoc}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
     }
     if (externalMapsBtn) {
-      externalMapsBtn.href = `https://maps.google.com/?q=${encodedLoc}`;
+      externalMapsBtn.href = customMapUrl || `https://maps.google.com/?q=${encodedLoc}`;
     }
     if (directionsMapsBtn) {
-      directionsMapsBtn.href = `https://www.google.com/maps/dir/?api=1&destination=${encodedLoc}`;
+      directionsMapsBtn.href = customMapUrl || `https://www.google.com/maps/dir/?api=1&destination=${encodedLoc}`;
     }
 
     if (mapModal) {
@@ -1235,14 +1236,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       journeyTitle: "The Wedding Journey",
       journeySubtitle: "Walk with us, function to function, to the sacred hour.",
-      mehendiTitle: "Mehendi",
-      mehendiTime: "24th February 2026 · 5:00 PM onwards",
-      haldiTitle: "Haldi & Sangeet",
-      haldiTime: "25th February 2026 · 10:48 AM",
+      pellikodukuTitle: "Pellikoduku",
+      pellikodukuTime: "30th November 2026 · 9:00 AM",
+      haldiTitle: "Haldi",
+      haldiTime: "2nd December 2026 · 11:30 AM",
+      naivedyaTitle: "Naivedya Samarpana",
+      naivedyaTime: "3rd December 2026 · 11:30 AM onwards",
       teluguWeddingTitle: "Telugu Wedding",
-      teluguWeddingTime: "26th February 2026 · 10:00 AM onwards",
-      kodavaTitle: "Kodava Ceremony",
-      kodavaTime: "26th February 2026 — Evening · 6:30 PM onwards",
+      teluguWeddingTime: "December 3, 2026, at 8:01 PM (Night)",
+      dondapaduVenue: "Ravichettu Bazar, Dondapadu",
       venueAddress: "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
 
       countdownToday: "Today is the day! We celebrate with love and gratitude.",
@@ -1277,14 +1279,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       journeyTitle: "వివాహ వేడుకల వివరాలు",
       journeySubtitle: "ప్రతి శుభ ఘడియలో మాతో కలిసి ఆనందించండి.",
-      mehendiTitle: "మెహందీ",
-      mehendiTime: "2026 ఫిబ్రవరి 24 · సాయంత్రం 5:00 గంటల నుండి",
-      haldiTitle: "హల్దీ & సంగీత్",
-      haldiTime: "2026 ఫిబ్రవరి 25 · ఉదయం 10:48 గంటలకు",
+      pellikodukuTitle: "పెళ్లికొడుకు చేయడం",
+      pellikodukuTime: "2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు",
+      haldiTitle: "హల్దీ",
+      haldiTime: "2026 డిసెంబర్ 2 · ఉదయం 11:30 గంటలకు",
+      naivedyaTitle: "దేవుడికి పెట్టుకోవడం",
+      naivedyaTime: "2026 డిసెంబర్ 3 · ఉదయం 11:30 గంటల నుండి",
       teluguWeddingTitle: "తెలుగు వివాహం",
-      teluguWeddingTime: "2026 ఫిబ్రవరి 26 · ఉదయం 10:00 గంటల నుండి",
-      kodavaTitle: "కొడవ సాంప్రదాయ వేడుక",
-      kodavaTime: "2026 ఫిబ్రవరి 26 · సాయంత్రం 6:30 గంటల నుండి",
+      teluguWeddingTime: "గురువారం, డిసెంబర్ 3, 2026 · రాత్రి 8:01 గంటలకు",
+      dondapaduVenue: "రావిచెట్టు బజార్, దొండపాడు",
       venueAddress: "డి.జె. ఉత్సవ్ మహల్, భవానీపురం, విజయవాడ",
 
       countdownToday: "ఈ రోజే ఆ శుభదినం! ప్రేమతో, కృతజ్ఞతలతో వేడుక చేసుకుంటున్నాం.",

@@ -18,15 +18,15 @@ Section Subtitle (Telugu) : ప్రతి శుభ ఘడియలో మా�
 
 
 ================================================================================
-EVENT 1: MEHENDI
+EVENT 1: Pellikoduku
 ================================================================================
 Enabled                   : YES
-Event Title (English)     : Mehendi
-Event Title (Telugu)      : మెహందీ
-Date & Time (English)     : 24th February 2026 · 5:00 PM onwards
-Date & Time (Telugu)      : 2026 ఫిబ్రవరి 24 · సాయంత్రం 5:00 గంటల నుండి
-Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
-Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Event Title (English)     : Pellikoduku 
+Event Title (Telugu)      : పెల్లికోడుకు చేయాడం
+Date & Time (English)     : 30th November 2026 · 9:00 AM 
+Date & Time (Telugu)      : 2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు
+Venue Name & Address      : Ravichettu Bazar , Dondapadu
+Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
 Icon / Motif              : assets/images/event-mehendi.webp
 
 
@@ -34,17 +34,28 @@ Icon / Motif              : assets/images/event-mehendi.webp
 EVENT 2: HALDI & SANGEET
 ================================================================================
 Enabled                   : YES
-Event Title (English)     : Haldi & Sangeet
-Event Title (Telugu)      : హల్దీ & సంగీత్
-Date & Time (English)     : 25th February 2026 · 10:48 AM
-Date & Time (Telugu)      : 2026 ఫిబ్రవరి 25 · ఉదయం 10:48 గంటలకు
-Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
-Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Event Title (English)     : Haldi 
+Event Title (Telugu)      : హల్దీ 
+Date & Time (English)     : 2nd December 2026 · 11:30 AM
+Date & Time (Telugu)      : 2 డిసెంబర్ 2026 · ఉదయం 11:30 గంటలకు
+Venue Name & Address      : Ravichettu Bazar , Dondapadu
+Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
 Icon / Motif              : assets/images/event-haldi-bowl.webp
 
+================================================================================
+EVENT 3: NAIVEDYA SAMARPANA
+================================================================================
+Enabled                   : YES
+Event Title (English)     : Naivedya Samarpana
+Event Title (Telugu)      : దేవుడికి పెట్టుకోవాడం
+Date & Time (English)     : 3rd December 2026 · 11:30 AM onwards
+Date & Time (Telugu)      : 3 డిసెంబర్ 2026 · ఉదయం 9:30 గంటలకు
+Venue Name & Address      : Ravichettu Bazar , Dondapadu
+Google Maps Location Link : https://maps.app.goo.gl/kWwubFrxRcYRc8jT6
+Icon / Motif              : assets/images/event-nadaswaram.webp
 
 ================================================================================
-EVENT 3: TELUGU WEDDING (MAIN MUHURTHAM)
+EVENT 4: TELUGU WEDDING (MAIN MUHURTHAM)
 ================================================================================
 Enabled                   : YES
 Event Title (English)     : Telugu Wedding
@@ -56,17 +67,7 @@ Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPU
 Icon / Motif              : assets/images/event-saptapadi.webp
 
 
-================================================================================
-EVENT 4: KODAVA CEREMONY / RECEPTION
-================================================================================
-Enabled                   : YES
-Event Title (English)     : Kodava Ceremony
-Event Title (Telugu)      : కొడవ సాంప్రదాయ వేడుక
-Date & Time (English)     : 26th February 2026 — Evening · 6:30 PM onwards
-Date & Time (Telugu)      : 2026 ఫిబ్రవరి 26 · సాయంత్రం 6:30 గంటల నుండి
-Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
-Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
-Icon / Motif              : assets/images/event-nadaswaram.webp
+
 
 
 ================================================================================

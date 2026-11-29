@@ -37,6 +37,20 @@
     directionsUrl: 'https://www.google.com/maps/dir/?api=1&destination=DJ+Usthav+Mahal,+Bhavanipuram,+Vijayawada'
   };
 
+  const dondapaduVenue = {
+    name: 'Ravichettu Bazar',
+    area: 'Dondapadu',
+    city: 'Dondapadu',
+    state: 'Andhra Pradesh',
+    country: 'India',
+    fullText: 'Ravichettu Bazar, Dondapadu',
+    fullTextUppercase: 'RAVICHETTU BAZAR, DONDAPADU',
+    mapsQuery: 'Ravichettu Bazar, Dondapadu',
+    mapsUrl: 'https://maps.app.goo.gl/kWwubFrxRcYRc8jT6',
+    embedUrl: 'https://maps.google.com/maps?q=Ravichettu+Bazar,+Dondapadu&t=&z=15&ie=UTF8&iwloc=&output=embed',
+    directionsUrl: 'https://maps.app.goo.gl/kWwubFrxRcYRc8jT6'
+  };
+
   const WEDDING_DATA = {
     meta: {
       title: 'Nageshwar Reddy & Neeraja Wedding Invitation | Thursday, 3 December 2026',
@@ -120,75 +134,68 @@
       sublineTe: 'పవిత్ర ముహూర్తం వైపు మా వేడుకలలో మాతో కలిసి అడుగులు వేయండి.',
       events: [
         {
-          id: 'wedding',
+          id: 'pellikoduku',
           title: {
-            en: 'Wedding',
-            te: 'కళ్యాణం'
+            en: 'Pellikoduku',
+            te: 'పెళ్లికొడుకు చేయడం'
           },
-          dateISO: '2026-12-03',
-          startISO: '2026-12-03T20:01:00+05:30',
-          endISO: '2026-12-03T23:59:59+05:30',
-          time: '8:01 PM',
-          venueRef: venue,
-          icon: 'assets/images/event-saptapadi.webp',
-          enabled: true
-        },
-        // Placeholders for future functions (show only once confirmed date & time are added)
-        {
-          id: 'mehendi',
-          title: {
-            en: 'Mehendi',
-            te: 'మెహందీ'
-          },
-          dateISO: 'TODO_CONFIRM',
-          startISO: 'TODO_CONFIRM',
-          endISO: 'TODO_CONFIRM',
-          time: 'TODO_CONFIRM',
-          venueRef: venue,
+          dateISO: '2026-11-30',
+          startISO: '2026-11-30T09:00:00+05:30',
+          endISO: '2026-11-30T13:00:00+05:30',
+          time: '9:00 AM',
+          timeEn: '30th November 2026 · 9:00 AM',
+          timeTe: '2026 నవంబర్ 30 · ఉదయం 9:00 గంటలకు',
+          venueRef: dondapaduVenue,
           icon: 'assets/images/event-mehendi.webp',
-          enabled: false
+          enabled: true
         },
         {
           id: 'haldi',
           title: {
             en: 'Haldi',
-            te: 'పసుపు వేడుక'
+            te: 'హల్దీ'
           },
-          dateISO: 'TODO_CONFIRM',
-          startISO: 'TODO_CONFIRM',
-          endISO: 'TODO_CONFIRM',
-          time: 'TODO_CONFIRM',
-          venueRef: venue,
+          dateISO: '2026-12-02',
+          startISO: '2026-12-02T11:30:00+05:30',
+          endISO: '2026-12-02T15:00:00+05:30',
+          time: '11:30 AM',
+          timeEn: '2nd December 2026 · 11:30 AM',
+          timeTe: '2026 డిసెంబర్ 2 · ఉదయం 11:30 గంటలకు',
+          venueRef: dondapaduVenue,
           icon: 'assets/images/event-haldi-bowl.webp',
-          enabled: false
+          enabled: true
         },
         {
-          id: 'sangeet',
+          id: 'naivedya',
           title: {
-            en: 'Sangeet',
-            te: 'సంగీత్'
+            en: 'Naivedya Samarpana',
+            te: 'దేవుడికి పెట్టుకోవడం'
           },
-          dateISO: 'TODO_CONFIRM',
-          startISO: 'TODO_CONFIRM',
-          endISO: 'TODO_CONFIRM',
-          time: 'TODO_CONFIRM',
-          venueRef: venue,
-          icon: 'assets/images/dholak_icon.svg',
-          enabled: false
-        },
-        {
-          id: 'reception',
-          title: {
-            en: 'Reception',
-            te: 'వివాహ విందు'
-          },
-          dateISO: 'TODO_CONFIRM',
-          startISO: 'TODO_CONFIRM',
-          endISO: 'TODO_CONFIRM',
-          time: 'TODO_CONFIRM',
-          venueRef: venue,
+          dateISO: '2026-12-03',
+          startISO: '2026-12-03T11:30:00+05:30',
+          endISO: '2026-12-03T14:00:00+05:30',
+          time: '11:30 AM',
+          timeEn: '3rd December 2026 · 11:30 AM onwards',
+          timeTe: '2026 డిసెంబర్ 3 · ఉదయం 11:30 గంటల నుండి',
+          venueRef: dondapaduVenue,
           icon: 'assets/images/event-nadaswaram.webp',
-          enabled: false
+          enabled: true
+        },
+        {
+          id: 'wedding',
+          title: {
+            en: 'Telugu Wedding',
+            te: 'తెలుగు వివాహం'
+          },
+          dateISO: '2026-12-03',
+          startISO: '2026-12-03T20:01:00+05:30',
+          endISO: '2026-12-03T23:59:59+05:30',
+          time: '8:01 PM',
+          timeEn: 'December 3, 2026, at 8:01 PM (Night)',
+          timeTe: 'గురువారం, డిసెంబర్ 3, 2026 · రాత్రి 8:01 గంటలకు',
+          venueRef: venue,
+          icon: 'assets/images/event-saptapadi.webp',
+          enabled: true
         }
       ]
     },
