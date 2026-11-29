@@ -1174,9 +1174,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function shareInvitation() {
     const shareData = {
-      title: data.share?.title || 'Wedding Invitation of Nageshwar Reddy & Neeraja',
+      title: data.share?.title || 'Nageshwar weds Neeraja',
       text: (currentLang === 'te' ? data.share?.textTe : data.share?.text) ||
-            'Nageshwar Reddy & Neeraja invite you to celebrate their wedding on Thursday, 3 December 2026 at DJ Usthav Mahal, Bhavanipuram, Vijayawada.',
+            'Nageshwar weds Neeraja — We invite you to celebrate our wedding on Thursday, 3 December 2026 at DJ Usthav Mahal, Bhavanipuram, Vijayawada.',
       url: window.location.href
     };
 

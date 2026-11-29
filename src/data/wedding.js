@@ -53,8 +53,8 @@
 
   const WEDDING_DATA = {
     meta: {
-      title: 'Nageshwar Reddy & Neeraja Wedding Invitation | Thursday, 3 December 2026',
-      titleTe: 'నాగేశ్వర్ రెడ్డి & నీరజ కళ్యాణ ఆహ్వాన పత్రిక | గురువారం, 3 డిసెంబర్ 2026',
+      title: 'Nageshwar weds Neeraja',
+      titleTe: 'నాగేశ్వర్ weds నీరజ',
       description: 'Nageshwar Reddy & Neeraja invite you to celebrate their wedding on Thursday, 3 December 2026 at DJ Usthav Mahal, Bhavanipuram, Vijayawada.',
       descriptionTe: 'నాగేశ్వర్ రెడ్డి మరియు నీరజల వివాహ మహోత్సవానికి మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నాము. వేదిక: డిజె ఉత్సవ్ మహల్, భవానీపురం, విజయవాడ.',
       url: 'https://wedding-invitation-website-x854.vercel.app/',
@@ -223,9 +223,9 @@
     },
 
     share: {
-      title: 'Wedding Invitation of Nageshwar Reddy & Neeraja',
-      text: 'Nageshwar Reddy & Neeraja invite you to celebrate their wedding on Thursday, 3 December 2026 at DJ Usthav Mahal, Bhavanipuram, Vijayawada. Please join us and shower your blessings!',
-      textTe: 'నాగేశ్వర్ రెడ్డి మరియు నీరజల వివాహ మహోత్సవానికి మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నాము. వేదిక: డిజె ఉత్సవ్ మహల్, భవానీపురం, విజయవాడ. మీ ఆశీస్సులు అందించండి!',
+      title: 'Nageshwar weds Neeraja',
+      text: 'Nageshwar weds Neeraja — We invite you to celebrate our wedding on Thursday, 3 December 2026 at DJ Usthav Mahal, Bhavanipuram, Vijayawada. Please join us and shower your blessings!',
+      textTe: 'నాగేశ్వర్ weds నీరజ — మా వివాహ మహోత్సవానికి మిమ్మల్ని సాదరంగా ఆహ్వానిస్తున్నాము. వేదిక: డిజె ఉత్సవ్ మహల్, భవానీపురం, విజయవాడ. మీ ఆశీస్సులు అందించండి!',
       url: 'https://wedding-invitation-website-x854.vercel.app/'
     },
 
