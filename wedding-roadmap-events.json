@@ -1,0 +1,82 @@
+{
+  "section": {
+    "title": {
+      "en": "The Wedding Journey",
+      "te": "వివాహ వేడుకల వివరాలు"
+    },
+    "subtitle": {
+      "en": "Walk with us, function to function, to the sacred hour.",
+      "te": "ప్రతి శుభ ఘడియలో మాతో కలిసి ఆనందించండి."
+    }
+  },
+  "events": [
+    {
+      "id": "event-mehendi",
+      "enabled": true,
+      "title": {
+        "en": "Mehendi",
+        "te": "మెహందీ"
+      },
+      "dateAndTime": {
+        "en": "24th February 2026 · 5:00 PM onwards",
+        "te": "2026 ఫిబ్రవరి 24 · సాయంత్రం 5:00 గంటల నుండి"
+      },
+      "venue": {
+        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
+        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+      },
+      "icon": "assets/images/event-mehendi.webp"
+    },
+    {
+      "id": "event-haldi",
+      "enabled": true,
+      "title": {
+        "en": "Haldi & Sangeet",
+        "te": "హల్దీ & సంగీత్"
+      },
+      "dateAndTime": {
+        "en": "25th February 2026 · 10:48 AM",
+        "te": "2026 ఫిబ్రవరి 25 · ఉదయం 10:48 గంటలకు"
+      },
+      "venue": {
+        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
+        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+      },
+      "icon": "assets/images/event-haldi-bowl.webp"
+    },
+    {
+      "id": "event-telugu",
+      "enabled": true,
+      "title": {
+        "en": "Telugu Wedding",
+        "te": "తెలుగు వివాహం"
+      },
+      "dateAndTime": {
+        "en": "December 3, 2026, at 8:01 PM (Night)",
+        "te": "గురువారం, డిసెంబర్ 3, 2026 · రాత్రి 8:01 గంటలకు"
+      },
+      "venue": {
+        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
+        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+      },
+      "icon": "assets/images/event-saptapadi.webp"
+    },
+    {
+      "id": "event-kodava",
+      "enabled": true,
+      "title": {
+        "en": "Kodava Ceremony",
+        "te": "కొడవ సాంప్రదాయ వేడుక"
+      },
+      "dateAndTime": {
+        "en": "26th February 2026 — Evening · 6:30 PM onwards",
+        "te": "2026 ఫిబ్రవరి 26 · సాయంత్రం 6:30 గంటల నుండి"
+      },
+      "venue": {
+        "name": "DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA",
+        "mapQuery": "DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA"
+      },
+      "icon": "assets/images/event-nadaswaram.webp"
+    }
+  ]
+}

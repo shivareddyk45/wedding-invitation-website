@@ -1,0 +1,93 @@
+================================================================================
+           WEDDING ROADMAP / JOURNEY EVENTS CONFIGURATION
+================================================================================
+Instructions:
+- Edit the details below for each event in the "The Wedding Journey" section.
+- You can change dates, times, titles, venues, and map links.
+- You can add new events or delete events you don't need.
+- When done, simply save this file and tell me "Update wedding events from text file",
+  or paste the updated text here in chat, and I will apply all changes to the website!
+
+================================================================================
+SECTION HEADER
+================================================================================
+Section Title (English)   : The Wedding Journey
+Section Title (Telugu)    : వివాహ వేడుకల వివరాలు
+Section Subtitle (English): Walk with us, function to function, to the sacred hour.
+Section Subtitle (Telugu) : ప్రతి శుభ ఘడియలో మాతో కలిసి ఆనందించండి.
+
+
+================================================================================
+EVENT 1: MEHENDI
+================================================================================
+Enabled                   : YES
+Event Title (English)     : Mehendi
+Event Title (Telugu)      : మెహందీ
+Date & Time (English)     : 24th February 2026 · 5:00 PM onwards
+Date & Time (Telugu)      : 2026 ఫిబ్రవరి 24 · సాయంత్రం 5:00 గంటల నుండి
+Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
+Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Icon / Motif              : assets/images/event-mehendi.webp
+
+
+================================================================================
+EVENT 2: HALDI & SANGEET
+================================================================================
+Enabled                   : YES
+Event Title (English)     : Haldi & Sangeet
+Event Title (Telugu)      : హల్దీ & సంగీత్
+Date & Time (English)     : 25th February 2026 · 10:48 AM
+Date & Time (Telugu)      : 2026 ఫిబ్రవరి 25 · ఉదయం 10:48 గంటలకు
+Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
+Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Icon / Motif              : assets/images/event-haldi-bowl.webp
+
+
+================================================================================
+EVENT 3: TELUGU WEDDING (MAIN MUHURTHAM)
+================================================================================
+Enabled                   : YES
+Event Title (English)     : Telugu Wedding
+Event Title (Telugu)      : తెలుగు వివాహం
+Date & Time (English)     : December 3, 2026, at 8:01 PM (Night)
+Date & Time (Telugu)      : గురువారం, డిసెంబర్ 3, 2026 · రాత్రి 8:01 గంటలకు
+Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
+Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Icon / Motif              : assets/images/event-saptapadi.webp
+
+
+================================================================================
+EVENT 4: KODAVA CEREMONY / RECEPTION
+================================================================================
+Enabled                   : YES
+Event Title (English)     : Kodava Ceremony
+Event Title (Telugu)      : కొడవ సాంప్రదాయ వేడుక
+Date & Time (English)     : 26th February 2026 — Evening · 6:30 PM onwards
+Date & Time (Telugu)      : 2026 ఫిబ్రవరి 26 · సాయంత్రం 6:30 గంటల నుండి
+Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
+Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Icon / Motif              : assets/images/event-nadaswaram.webp
+
+
+================================================================================
+OPTIONAL / EXTRA EVENT TEMPLATE (Copy & paste below to add another event)
+================================================================================
+/*
+Enabled                   : YES
+Event Title (English)     : Reception
+Event Title (Telugu)      : వివాహ విందు
+Date & Time (English)     : 4th December 2026 · 7:00 PM onwards
+Date & Time (Telugu)      : 2026 డిసెంబర్ 4 · సాయంత్రం 7:00 గంటల నుండి
+Venue Name & Address      : DJ USTHAV MAHAL, BHAVANIPURAM, VIJAYAWADA
+Google Maps Location Link : https://maps.google.com/?q=DJ+USTHAV+MAHAL+BHAVANIPURAM+VIJAYAWADA
+Icon / Motif              : assets/images/event-nadaswaram.webp
+*/
+
+================================================================================
+AVAILABLE ICONS LIST:
+- assets/images/event-mehendi.webp     (Mehendi cone & hands)
+- assets/images/event-haldi-bowl.webp  (Haldi bowl & turmeric)
+- assets/images/event-saptapadi.webp   (Saptapadi / Sacred fire steps)
+- assets/images/event-nadaswaram.webp  (Nadaswaram & traditional instruments)
+- assets/images/dholak_icon.svg        (Dholak / Sangeet musical drum)
+================================================================================
